@@ -19,3 +19,7 @@ I build Python tools for automation and local AI, and I design 3D assemblies in 
 | [TAV 02](https://github.com/grisha8607/tav-02-sideboard-cad) | Compare a walnut sideboard concept with its dimensioned drawings, hardware breakdowns and editable assembly. |
 | [MechaCore](https://github.com/grisha8607/mechacore) | Change the roller count or spacing in Python and regenerate a conveyor concept, part meshes and a bill of materials. |
 | [Jewelry collection](https://github.com/grisha8607/au585-jewelry-collection) | Explore three jewelry designs through Blender models, STL files and workshop notes. |
+
+## Construction estimating
+
+[Review two fit-out estimates and download the Excel models](construction-estimating/) — a Lisbon boutique hotel and an Austin office, with measured quantities, pack-level pricing and crew schedules.
