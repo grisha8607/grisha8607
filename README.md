@@ -4,7 +4,8 @@
 
 I have 10+ years of experience in residential construction and interior fit-outs. I prepare quantity takeoffs, price materials and labour, and build Python tools to check estimates and compare bids.
 
-Based in Armenia · Available for remote work · [Contact me on LinkedIn](https://www.linkedin.com/in/grigor-apinyan-967949444/)
+🟢 **Available for remote work and freelance projects worldwide** · Based in Armenia  
+[apinyangrigor@gmail.com](mailto:apinyangrigor@gmail.com) · [LinkedIn](https://www.linkedin.com/in/grigor-apinyan-967949444/)
 
 ## From drawings to a priced bid
 
